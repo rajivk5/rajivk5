@@ -1,13 +1,30 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Rajiv Kumar — MERN Stack Developer" width="100%" />
+<div align="center">
+  <img
+    src="./banner.png"
+    alt="Rajiv Kumar - MERN Stack Developer"
+    width="100%"
+  />
+</div>
 
 <br />
 
-<img src="https://camo.githubusercontent.com/e452be8994bfc6f2ee79462027450b969c8123b6c3730a24a7f12d42a2a7ad63/68747470733a2f2f76697369746f722d62616467652e6c616f62692e6963752f62616467653f706167655f69643d637269737469616e6f6c6976657261312e637269737469616e6f6c69766572613126" alt="Profile visitors" />
-<img src="https://camo.githubusercontent.com/e01744ed3af71c679e361a83083f04f17d17ffac37a2d606b918cc7b9b3adefa/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f6c6173742d636f6d6d69742f637269737469616e6f6c6976657261312f6f70656e7669643f636f6c6f723d627269676874677265656e" alt="Last commit" />
-<img src="https://camo.githubusercontent.com/85de055000acfe7482b3a54d41b634fbe0e18e827e77c233b1439773e9d38dc8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5265706f7369746f726965732d33382d666163633135" alt="Repositories" />
+<div align="center">
 
+  <!-- Profile Visitors -->
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5"
+       alt="Profile Visitors" />
+
+  <!-- Last Commit -->
+  <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen"
+       alt="Last Commit" />
+
+  <!-- Public Repository Count -->
+  <img src="https://img.shields.io/github/repo-count/rajivk5?label=Repositories&color=facc15"
+       alt="Repositories" />
+
+</div>
 </div>
 
 ---
