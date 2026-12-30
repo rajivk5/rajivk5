@@ -10,21 +10,7 @@
 
 <br />
 
-<div align="center">
-
-  <!-- Profile Visitors -->
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5"
-       alt="Profile Visitors" />
-
-  <!-- Last Commit -->
-  <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen"
-       alt="Last Commit" />
-
-  <!-- Public Repository Count -->
-  <img src="https://img.shields.io/github/repo-count/rajivk5?label=Repositories&color=facc15"
-       alt="Repositories" />
-
-</div>
+<p align="center"><img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Visitors" /> <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen" alt="Last Commit" /> <img src="https://img.shields.io/github/repo-count/rajivk5?label=Repositories&color=facc15" alt="Repositories" /></p>
 </div>
 
 ---
