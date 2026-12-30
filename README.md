@@ -5,6 +5,7 @@
     src="./assets/banner.png"
     alt="Rajiv Kumar - MERN Stack Developer"
     width="100%"
+    draggable="false"
   />
 </div>
 
