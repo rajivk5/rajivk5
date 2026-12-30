@@ -12,9 +12,9 @@
 <br />
 
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Visitors" />
-  <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen" alt="Last Commit" />
-  <img src="https://badges.pufler.dev/repos/rajivk5" alt="Repositories" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Visitors" draggable="false" />
+  <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen" alt="Last Commit" draggable="false" />
+  <img src="https://badges.pufler.dev/repos/rajivk5" alt="Repositories" draggable="false" />
 </p>
 
 </div>
