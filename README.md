@@ -19,10 +19,9 @@ I'm Rajiv Kumar, a MERN Stack Developer working with React.js, Node.js, Express.
 
 ## Technology Stack
 
-**Frontend:** HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Material UI  
-**Backend:** Node.js, Express.js, REST APIs, MVC architecture  
-**Database:** MongoDB, Mongoose  
-**Tools:** Git, GitHub, VS Code, Postman, npm
+<p align="center">
+  <img src="./assets/technology-stack.svg" alt="Rajiv's core technology stack" width="100%" />
+</p>
 
 ## Contribution City
 
@@ -30,12 +29,13 @@ I'm Rajiv Kumar, a MERN Stack Developer working with React.js, Node.js, Express.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajivk5&bg_color=071b1b&color=72e5c6&line=22cda5&point=e8fff8&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
 </p>
 
-## GitHub Statistics
+## GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajivk5&show_icons=true&hide_border=true&bg_color=071b1b&title_color=72e5c6&text_color=d6e8e4&icon_color=22cda5" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajivk5&layout=compact&hide_border=true&bg_color=071b1b&title_color=72e5c6&text_color=d6e8e4" alt="Most used languages" />
+  <img src="./assets/github-overview.svg" alt="GitHub profile overview" width="100%" />
 </p>
+
+The overview graphic is intentionally self-contained, so it does not depend on third-party statistics image services. Visit the [GitHub profile](https://github.com/rajivk5) for current repository and contribution counts.
 
 ## Featured Project
 
