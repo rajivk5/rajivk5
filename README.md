@@ -1,27 +1,27 @@
 # Rajiv Kumar
 
-\<div align="center">
+<div align="center">
 
-\<img src="./assets/banner.webp" width="100%" alt="Rajiv Kumar - MERN Stack Developer" />
+<img src="./assets/banner.webp" width="100%" alt="Rajiv Kumar - MERN Stack Developer" />
 
-\<br />
+<br />
 
-\<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=818CF8&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1500\&color=818CF8\&center=true\&vCenter=true\&width=650\&lines=MERN+Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB)" alt="MERN Stack Developer" />
-\</a>
+<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">
+&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=818CF8&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1500\&color=818CF8\&center=true\&vCenter=true\&width=650\&lines=MERN+Stack+Developer;Building+Modern+Web+Applications;React.js+%7C+Node.js+%7C+MongoDB)" alt="MERN Stack Developer" />
+</a>
 
-\<br />
+<br />
 
-\<a href="[https://moreaboutrajiv.netlify.app/](https://moreaboutrajiv.netlify.app/)">Portfolio\</a>   ·  
-\<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">GitHub\</a>   ·  
-\<a href="[https://www.linkedin.com/in/rajiv-kumar-574292212/](https://www.linkedin.com/in/rajiv-kumar-574292212/)">LinkedIn\</a>   ·  
-\<a href="[https://www.instagram.com/rajivbyte/](https://www.instagram.com/rajivbyte/)">Instagram\</a>
+<a href="[https://moreaboutrajiv.netlify.app/](https://moreaboutrajiv.netlify.app/)">Portfolio</a>   ·  
+<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">GitHub</a>   ·  
+<a href="[https://www.linkedin.com/in/rajiv-kumar-574292212/](https://www.linkedin.com/in/rajiv-kumar-574292212/)">LinkedIn</a>   ·  
+<a href="[https://www.instagram.com/rajivbyte/](https://www.instagram.com/rajivbyte/)">Instagram</a>
 
-\<br />\<br />
+<br /><br />
 
-\<img src="[https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5](https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5)" alt="Profile Visitors" />
+<img src="[https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5](https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5)" alt="Profile Visitors" />
 
-\</div>
+</div>
 
 ---
 
@@ -43,19 +43,19 @@ I develop responsive web applications, interactive user interfaces and backend s
 
 **Frontend**
 
-\<div align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,react,html,css,tailwind,mui](https://skillicons.dev/icons?i=js,react,html,css,tailwind,mui)" alt="JavaScript, React, HTML, CSS, Tailwind CSS and Material UI" />
-\</div>
+<div align="left">
+&#x20; <img src="[https://skillicons.dev/icons?i=js,react,html,css,tailwind,mui](https://skillicons.dev/icons?i=js,react,html,css,tailwind,mui)" alt="JavaScript, React, HTML, CSS, Tailwind CSS and Material UI" />
+</div>
 
 **Backend & Database**
 
-\<div align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" alt="Node.js, Express.js and MongoDB" /> \</div>
+<div align="left">   <img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" alt="Node.js, Express.js and MongoDB" /> </div>
 
 **Development Tools**
 
-\<div align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" alt="Git, GitHub, Postman and VS Code" />
-\</div>
+<div align="left">
+&#x20; <img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" alt="Git, GitHub, Postman and VS Code" />
+</div>
 
 ---
 
@@ -112,38 +112,38 @@ An image discovery application with API-powered search and dynamic gallery rende
 
 ## GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img width="48%" src="[https://github-stats-extended.vercel.app/api?username=rajivk5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=rajivk5\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
+<img width="48%" src="[https://github-stats-extended.vercel.app/api?username=rajivk5&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=rajivk5\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics" />
 
-\<img width="48%" src="[https://github-stats-extended.vercel.app/api/top-langs?username=rajivk5&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs?username=rajivk5\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+<img width="48%" src="[https://github-stats-extended.vercel.app/api/top-langs?username=rajivk5&layout=compact&theme=tokyonight&hide_border=true](https://github-stats-extended.vercel.app/api/top-langs?username=rajivk5\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
 
-\<br />\<br />
+<br /><br />
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=rajivk5&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rajivk5\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+<img width="70%" src="[https://streak-stats.demolab.com?user=rajivk5&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rajivk5\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
 
-\</div>
+</div>
 
 ---
 
 ## Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://moreaboutrajiv.netlify.app/](https://moreaboutrajiv.netlify.app/)">Portfolio\</a>   ·  
-\<a href="[https://www.linkedin.com/in/rajiv-kumar-574292212/](https://www.linkedin.com/in/rajiv-kumar-574292212/)">LinkedIn\</a>   ·  
-\<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">GitHub\</a>   ·  
-\<a href="[https://www.instagram.com/rajivbyte/](https://www.instagram.com/rajivbyte/)">Instagram\</a>
+<a href="[https://moreaboutrajiv.netlify.app/](https://moreaboutrajiv.netlify.app/)">Portfolio</a>   ·  
+<a href="[https://www.linkedin.com/in/rajiv-kumar-574292212/](https://www.linkedin.com/in/rajiv-kumar-574292212/)">LinkedIn</a>   ·  
+<a href="[https://github.com/rajivk5](https://github.com/rajivk5)">GitHub</a>   ·  
+<a href="[https://www.instagram.com/rajivbyte/](https://www.instagram.com/rajivbyte/)">Instagram</a>
 
-\<br />\<br />
+<br /><br />
 
 **Technology Samjho, Smart Bano.**
 
 Sharing technology knowledge in simple Hindi through @rajivbyte.
 
-\<br />
+<br />
 
 Thanks for visiting my GitHub profile.
 
-\</div>
+</div>
 
