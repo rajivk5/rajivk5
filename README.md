@@ -13,7 +13,6 @@
 <p>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Profile Visitors" />
   <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen&style=flat-square" alt="Last Commit" />
-  <img src="https://img.shields.io/github/followers/rajivk5?label=Followers&style=flat-square&color=6366f1" alt="GitHub Followers" />
 </p>
 
 <p>
@@ -102,8 +101,6 @@ My current focus areas include:
 - Authentication and application security.
 - Problem solving and DSA.
 - Exploring cloud technologies and AI tools.
-
-I also create educational technology content in Hindi through [@rajivbyte](https://www.instagram.com/rajivbyte/), making complex technical concepts easier to understand.
 
 </details>
 
@@ -276,10 +273,6 @@ Key features:
 </a>
 
 <br /><br />
-
-### Technology Samjho, Smart Bano
-
-Sharing technology knowledge in simple Hindi through @rajivbyte.
 
 **Thanks for visiting my GitHub profile.**
 
