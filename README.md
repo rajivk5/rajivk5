@@ -10,7 +10,12 @@
 
 <br />
 
-<p align="center"><img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Visitors" /> <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen" alt="Last Commit" /> <img src="https://img.shields.io/github/repo-count/rajivk5?label=Repositories&color=facc15" alt="Repositories" /></p>
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajivk5.rajivk5" alt="Visitors" />
+  <img src="https://img.shields.io/github/last-commit/rajivk5/rajivk5?color=brightgreen" alt="Last Commit" />
+  <img src="https://badges.pufler.dev/repos/rajivk5" alt="Repositories" />
+</p>
+
 </div>
 
 ---
@@ -53,17 +58,21 @@ I build responsive web applications, interactive user experiences, and scalable 
 ## Featured Projects
 
 ### ShopSphere — E-commerce Backend Platform
+
 A Node.js, Express.js, and MongoDB backend project built around REST APIs and MVC architecture.
 
 [View repository](https://github.com/rajivk5/ShopSphere-E-commerce-Backend-Platform)
 
 ### EduArcade
+
 A React-based educational gaming platform designed to make learning interactive for children.
 
 ### Food Delivery App
+
 A frontend project exploring food discovery and delivery experiences using React and public APIs.
 
 ### Interactive Image Gallery
+
 An image gallery project built with React and the Unsplash API.
 
 ## Connect With Me
