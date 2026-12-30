@@ -2,7 +2,7 @@
 
 <div align="center">
   <img
-    src="./assets/banner.png"
+    src="./assets/banner.webp"
     alt="Rajiv Kumar - MERN Stack Developer"
     width="100%"
     draggable="false"
