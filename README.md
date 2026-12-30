@@ -32,10 +32,14 @@ I'm Rajiv Kumar, a MERN Stack Developer working with React.js, Node.js, Express.
 ## GitHub Overview
 
 <p align="center">
-  <img src="./assets/github-overview.svg" alt="GitHub profile overview" width="100%" />
+  <a href="https://githubcard.com/rajivk5/card?utm_source=github&amp;utm_medium=readme&amp;template=pro-terminal">
+    <img src="https://githubcard.com/rajivk5.svg?template=pro-terminal" alt="Rajiv Kumar's GitHub profile card" width="600" />
+  </a>
 </p>
 
-The overview graphic is intentionally self-contained, so it does not depend on third-party statistics image services. Visit the [GitHub profile](https://github.com/rajivk5) for current repository and contribution counts.
+<p align="center">
+  <sub>Live profile information provided by <a href="https://githubcard.com/">GitHubCard</a>.</sub>
+</p>
 
 ## Featured Project
 
